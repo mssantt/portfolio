@@ -4,7 +4,7 @@ Portfólio de **Milleny Santos**, estudante de Estética e Cosmética na Faculda
 
 O site apresenta a formação, os cursos de especialização, a trajetória profissional (e como cada experiência agrega à estética), os diferenciais e os canais de contato.
 
-**Site:** https://viniscastro.github.io/portfolio_ms/
+**Site:** https://mssantt.github.io/portfolio/
 
 ## Tecnologias
 
