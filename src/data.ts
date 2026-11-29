@@ -160,9 +160,9 @@ export const strengths: { icon: StrengthIcon; title: string; text: string }[] = 
 ]
 
 export const traits = [
-  'Boa comunicação',
-  'Aprendizado rápido',
-  'Trabalho em equipe',
-  'Pontualidade',
-  'Determinação',
+  'Vivência em ambiente hospitalar',
+  'Postura ética e sigilo profissional',
+  'Experiência em venda consultiva',
+  'Inteligência emocional no atendimento',
+  'Cinco especializações já no 2º período',
 ]

@@ -41,7 +41,7 @@ export function Hero() {
         <div>
           <p className="load-fade mb-6 inline-flex items-center gap-3 rounded-full border border-quartz bg-paper px-4 py-1.5 text-sm text-ink-soft">
             <span className="pulse relative h-2 w-2 rounded-full bg-rose text-rose" />
-            Disponível para estágio e primeira vaga
+            Aberta a oportunidades em clínicas de estética
           </p>
 
           <h1 className="load-in font-display text-[clamp(3.6rem,11vw,8.5rem)] font-normal leading-[0.9] tracking-[-0.03em] text-ink">

@@ -62,10 +62,17 @@ export function Strengths() {
         </ul>
 
         <Reveal className="mt-14 flex flex-col gap-4 md:flex-row md:items-baseline md:gap-8">
-          <h3 className="shrink-0 text-sm text-petal">Também sou</h3>
-          <ul className="flex flex-wrap gap-x-6 gap-y-2 font-display text-2xl italic text-paper/90 md:text-3xl">
-            {traits.map((trait) => (
-              <li key={trait}>{trait.toLowerCase()}</li>
+          <h3 className="shrink-0 text-sm text-petal">Também possuo</h3>
+          <ul className="flex flex-col gap-y-2 font-display text-2xl italic text-paper/90 md:flex-row md:flex-wrap md:gap-x-5 md:text-3xl">
+            {traits.map((trait, i) => (
+              <li key={trait} className="flex items-baseline gap-5">
+                {trait.toLowerCase()}
+                {i < traits.length - 1 && (
+                  <span aria-hidden="true" className="hidden text-base not-italic text-petal md:inline">
+                    ✦
+                  </span>
+                )}
+              </li>
             ))}
           </ul>
         </Reveal>
