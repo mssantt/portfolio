@@ -20,11 +20,11 @@ Nenhuma biblioteca de animação: tudo é feito com CSS e hooks próprios (`Inte
 
 | Seção | O que mostra |
 |---|---|
-| Início | Nome com entrada animada, arco com monograma, selo circular girando e faixa com os tratamentos |
+| Início | Selo "Aberta a oportunidades em clínicas de estética" com ponto piscando, nome com entrada animada, arco com monograma, selo circular girando e faixa com os tratamentos |
 | Sobre | Manifesto que se revela palavra por palavra com a rolagem e ficha com formação e objetivo |
 | Cursos | Cursos de especialização em formato de acordeão, separados por área (Facial, Corporal, Regenerativa) |
 | Trajetória | Formação e experiências de 2022 a 2026, com linha de progresso e o quadro "Como isso agrega à estética" |
-| Diferenciais | Biossegurança, conhecimento atualizado, atendimento humanizado e organização |
+| Diferenciais | Biossegurança, conhecimento atualizado, atendimento humanizado e organização, mais a lista "Também possuo" (vivência hospitalar, ética e sigilo, venda consultiva, inteligência emocional, cinco especializações) |
 | Contato | WhatsApp, e-mail (com botão de copiar) e Instagram |
 
 ## Recursos de interface
@@ -82,7 +82,10 @@ Quase todo o texto está em [`src/data.ts`](src/data.ts):
 - `manifesto` e `facts`: frase e ficha da seção Sobre
 - `courses`: cursos (título, área, descrição e tópicos)
 - `journey`: formação e experiências, incluindo o texto "Como isso agrega à estética"
-- `strengths` e `traits`: diferenciais e qualidades pessoais
+- `strengths`: os quatro pilares da seção Diferenciais
+- `traits`: itens da lista "Também possuo"
+
+O texto do selo do topo fica direto em [`src/components/Hero.tsx`](src/components/Hero.tsx).
 
 As cores ficam no bloco `@theme` de [`src/index.css`](src/index.css).
 
@@ -90,6 +93,6 @@ As cores ficam no bloco `@theme` de [`src/index.css`](src/index.css).
 
 Cada push na branch `main` roda o workflow [`deploy.yml`](.github/workflows/deploy.yml), que gera o build e publica no GitHub Pages.
 
-Para funcionar, o GitHub Pages precisa estar ativado em **Settings → Pages**, com a origem **GitHub Actions**. Em repositório privado, o Pages exige um plano pago do GitHub.
+O GitHub Pages está configurado em **Settings → Pages** com a origem **GitHub Actions**. O andamento de cada publicação aparece na aba **Actions** do repositório.
 
 O `vite.config.ts` usa `base: './'`, então o site funciona com qualquer nome de repositório.
