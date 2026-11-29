@@ -164,5 +164,5 @@ export const traits = [
   'Postura ética e sigilo profissional',
   'Experiência em venda consultiva',
   'Inteligência emocional no atendimento',
-  'Cinco especializações já no 2º período',
+  'Cinco especializações',
 ]
